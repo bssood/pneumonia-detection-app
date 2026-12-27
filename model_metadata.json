@@ -1,0 +1,12 @@
+{
+    "model_name": "Model 5 - Enhanced VGG16",
+    "backbone": "VGG16",
+    "image_size": 224,
+    "class_names": [
+        "Normal",
+        "Lung Opacity",
+        "No Lung Opacity / Not Normal"
+    ],
+    "normalization": "per_image_minmax",
+    "input_channels": 3
+}
